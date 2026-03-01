@@ -1,5 +1,6 @@
 import streamlit as st
 import pandas as pd
+import numpy as np
 from scipy import stats
 from scipy.integrate import solve_ivp
 import matplotlib.pyplot as plt
@@ -79,3 +80,4 @@ plt.xlabel('day')
 plt.ylabel('population')
 plt.legnd(['Susceptible', 'Infectious', 'Removed'])
 st.pyplot(plt)
+
